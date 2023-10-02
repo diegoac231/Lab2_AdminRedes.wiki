@@ -57,6 +57,10 @@ Paso siguiente fue la configuracion del EIGRP, teniendo en cuenta que su mejor c
 
 Este se realizo con los siguientes comandos
 
+![image](https://github.com/diegoac231/Lab2_AdminRedes/assets/125577841/1794c528-d31f-4718-83ef-2aea54075f26)
+
+Teniendo en cuenta que se habilita el servicio y por interfaz se defina la dirección ipv6 que corresponda. En este caso la de intranet bogota y con el link local de los computadores de esta red.
 
 ### Conclusiones
 
+Con esta practica se pudo afianzar conceptos pasados en los cuales se tuvo dificultades y permitio este importante acercamiento a IPV6 que dia a dia esta mas presente. La practica de EIGRP O OSPF son conceptos que aun cuestan llevar a la practica y se esperan ser dominados en un futuro.
